@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleAdAuth", "SimpleAdAuth\SimpleAdAuth.csproj", "{297540E5-C61E-4616-9759-DEFD79357E55}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleAdAuth.Data", "SimpleAdAuth.Data\SimpleAdAuth.Data.csproj", "{AD1F878B-58CF-487B-8350-528549572374}"
+	ProjectSection(ProjectDependencies) = postProject
+		{297540E5-C61E-4616-9759-DEFD79357E55} = {297540E5-C61E-4616-9759-DEFD79357E55}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{297540E5-C61E-4616-9759-DEFD79357E55}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{297540E5-C61E-4616-9759-DEFD79357E55}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{297540E5-C61E-4616-9759-DEFD79357E55}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{297540E5-C61E-4616-9759-DEFD79357E55}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AD1F878B-58CF-487B-8350-528549572374}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AD1F878B-58CF-487B-8350-528549572374}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AD1F878B-58CF-487B-8350-528549572374}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AD1F878B-58CF-487B-8350-528549572374}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {56DCDEDA-DD3A-4137-B0F7-5C546234FE9F}
+	EndGlobalSection
+EndGlobal
